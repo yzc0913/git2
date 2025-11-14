@@ -1,0 +1,2 @@
+git remote rm origin
+git push origin master:main
